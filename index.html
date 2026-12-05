@@ -98,7 +98,7 @@
                   <button class="btn btn-link btn-sm p-0 ms-1" @click="fetchEnrolment(lesson._id)">Refresh</button>
                 </li>
               </ul>
-
+<!-- Add lesson to shopping cart button (disabled when out of stock) -->
               <button
                 class="btn btn-success mt-auto w-100"
                 :disabled="lesson.space === 0"
